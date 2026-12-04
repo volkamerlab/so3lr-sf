@@ -116,7 +116,7 @@ All so3lr-sf benchmark results use the 2606 release, which is what `so3lr-t-s/m/
 
 Without `--model`, `so3lrsf` uses upstream's default, `so3lr-tauri-m-2606` (SO3LR-T-M). Earlier
 version (v1) defaulted to the original SO3LR model; use `--model so3lr` to reproduce those results.
-The Tauri weights are licensed CC BY-NC 4.0 (see the upstream `so3lr` repository).
+The Tauri weights are licensed CC BY-NC 4.0 (non-commercial use only); see the [so3lr NOTICES](https://github.com/general-molecular-simulations/so3lr/blob/main/NOTICES.md).
 
 ```bash
 uv run so3lrsf --protein protein.pdb --ligands ligand.sdf --model so3lr-t-m
@@ -452,15 +452,6 @@ We welcome contributions! Please see our CONTRIBUTING.md (to be written) for det
 
 </details>
 
-
-<details>
-<summary><h2>📄 License</h2></summary>
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-</details>
-
-
 ## 📚 Citation
 
 If you use SO3LR-SF in your work, please cite the preprint:
@@ -509,3 +500,11 @@ SO3LR:
   doi     = {10.1021/jacs.5c09558}
 }
 ```
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+The SO3LR Tauri model weights (including the default model) are licensed separately under
+CC BY-NC 4.0, which does not permit commercial use; the original SO3LR weights are MIT.
+See the [NOTICES](https://github.com/general-molecular-simulations/so3lr/blob/main/NOTICES.md) in `so3lr` repository.
