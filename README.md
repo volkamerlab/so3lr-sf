@@ -12,7 +12,7 @@ SO3LR-SF is a comprehensive Python package for calculating protein-ligand intera
 </p>
 
 <details>
-<summary><h2>🚀 Features</h2></summary>
+<summary><h2>🚀 Features</h2><br><sub>Click to show / hide</sub></summary>
 
 ### Core Functionality
 - **Protein-Ligand Binding Energy Calculation**: Calculate binding energies using SO3LR force fields
@@ -36,7 +36,7 @@ SO3LR-SF is a comprehensive Python package for calculating protein-ligand intera
 </details>
 
 <details>
-<summary><h2>📦 Installation</h2></summary>
+<summary><h2>📦 Installation</h2><br><sub>Click to show / hide</sub></summary>
 
 ### Prerequisites
 - Python 3.12 or 3.13
@@ -116,7 +116,7 @@ All so3lr-sf benchmark results use the 2606 release, which is what `so3lr-t-s/m/
 
 Without `--model`, `so3lrsf` uses upstream's default, `so3lr-tauri-m-2606` (SO3LR-T-M). Earlier
 version (v1) defaulted to the original SO3LR model; use `--model so3lr` to reproduce those results.
-The Tauri weights are licensed CC BY-NC 4.0 (see the upstream `so3lr` repository).
+The Tauri weights are licensed CC BY-NC 4.0 (non-commercial use only); see the [so3lr NOTICES](https://github.com/general-molecular-simulations/so3lr/blob/main/NOTICES.md).
 
 ```bash
 uv run so3lrsf --protein protein.pdb --ligands ligand.sdf --model so3lr-t-m
@@ -153,7 +153,7 @@ docker run --rm -v "$PWD:/src" -w /src \
 </details>
 
 <details>
-<summary><h2>🏗️ Architecture</h2></summary>
+<summary><h2>🏗️ Architecture</h2><br><sub>Click to show / hide</sub></summary>
 
 ### Module Organization
 ```
@@ -195,7 +195,7 @@ results_steps_{#_steps}_fmax{FMAX}/
 
 
 <details>
-<summary><h2>📋 Command Line Interface</h2></summary>
+<summary><h2>📋 Command Line Interface</h2><br><sub>Click to show / hide</sub></summary>
 
 ### Simple example
 
@@ -257,7 +257,7 @@ warning is emitted — use PDB input for the full protocol.
 
 
 <details>
-<summary><h2>🔧 Quick Start</h2></summary>
+<summary><h2>🔧 Quick Start</h2><br><sub>Click to show / hide</sub></summary>
 
 ### Basic Usage
 
@@ -301,7 +301,7 @@ print(f"Component contributions: {analysis['component_totals']}")
 
 
 <details>
-<summary><h2>💡 Examples</h2></summary>
+<summary><h2>💡 Examples</h2><br><sub>Click to show / hide</sub></summary>
 
 ### Example 1: Basic Calculation
 ```bash
@@ -377,7 +377,7 @@ so3lrsf \
 </details>
 
 <details>
-<summary><h2>📊 Output Files</h2></summary>
+<summary><h2>📊 Output Files</h2><br><sub>Click to show / hide</sub></summary>
 
 ### Results Summary example (`results_summary.json`)
 ```json
@@ -442,7 +442,7 @@ so3lrsf \
 
 
 <details>
-<summary><h2>🤝 Contributing</h2></summary>
+<summary><h2>🤝 Contributing</h2><br><sub>Click to show / hide</sub></summary>
 
 We welcome contributions! Please see our CONTRIBUTING.md (to be written) for details on:
 - Code style and formatting
@@ -451,15 +451,6 @@ We welcome contributions! Please see our CONTRIBUTING.md (to be written) for det
 - Pull request process
 
 </details>
-
-
-<details>
-<summary><h2>📄 License</h2></summary>
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-</details>
-
 
 ## 📚 Citation
 
@@ -509,3 +500,11 @@ SO3LR:
   doi     = {10.1021/jacs.5c09558}
 }
 ```
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+The SO3LR Tauri model weights (including the default model) are licensed separately under
+CC BY-NC 4.0, which does not permit commercial use; the original SO3LR weights are MIT.
+See the [NOTICES](https://github.com/general-molecular-simulations/so3lr/blob/main/NOTICES.md) in `so3lr` repository.
